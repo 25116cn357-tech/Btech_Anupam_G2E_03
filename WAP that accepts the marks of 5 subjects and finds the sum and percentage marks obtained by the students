@@ -1,0 +1,13 @@
+#include <stdio.h>
+int main() {
+float subject_1, subject_2, subject_3, subject_4, subject_5;
+float total, average, percentage;
+printf("Enter the marks of five subjects: ");
+scanf("%f%f%f%f%f", &subject_1, &subject_2, &subject_3, &subject_4, &subject_5);
+total = subject_1 + subject_2 + subject_3 + subject_4 + subject_5;
+average = total / 5.0;
+percentage = (total / 500.0) * 100;
+printf("Total: %.2f, Average: %.2f, Percentage: %.2f
+", total, average, percentage);
+return 0;
+}
